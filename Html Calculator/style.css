@@ -1,0 +1,105 @@
+*{
+    margin: 0;
+    padding: 0;
+    border: border-box;
+    color: white;
+}
+
+body,html{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color:magenta;
+}
+
+.container{
+    height: 85%;
+    width: 25%;
+    background-color: #37353E;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    border-radius: 15px;
+    border: 5px solid rgb(0, 0, 0);
+}
+
+.button{
+    height: 4rem;
+    width: 4rem;
+    border-radius: 15px;
+    margin: 0 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+#display{
+    height: 6rem;
+    width: 85%;
+    margin: 5px 10px;
+    border-radius: 7px;
+    font-size: xx-large;
+    font-weight: 900;
+    color: rgb(255, 255, 255);
+    padding-left: 10px;
+    background-color: #160F30;
+    border: 5px solid rgb(0, 0, 0);
+    box-shadow: 5px 5px 10px black;
+}
+
+button{
+    height: 100%;
+    width: 100%;
+    background-color: #798886;
+    border-radius: 15px;
+    border: 3px solid black;
+    transition: border 0.5s linear 0s;
+    box-shadow: 5px 5px 5px black;
+}
+
+.diff1{
+    background-color: #E4004B;
+}
+
+.diff2{
+    background-color: orange;
+}
+
+button:hover{
+    border: 3px solid #06ecf8;
+    font-size: large;
+    background-color: #424b4a;
+    cursor: pointer;
+}
+
+button:active{
+    background-color: rgb(128, 146, 144);
+}
+
+.diff1:hover{
+    background-color: #89022f;
+}
+
+.diff1:active{
+    background-color: #e63f77;
+}
+
+.diff2:hover{
+    background-color: rgb(148, 97, 3);
+}
+
+.diff2:active{
+    background-color: rgb(228, 174, 73);
+}
+
+#clear{
+    font-size: smaller;
+}
+
+#back{
+    font-size: small;
+}
